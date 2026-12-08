@@ -1,0 +1,16 @@
+{
+  "name": "opencode-aa-scores",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Shows Artificial Analysis Intelligence Index scores next to OpenCode model names (plain in the built-in picker, colored in the custom /aamodels picker and footer badge)",
+  "license": "MIT",
+  "keywords": ["opencode", "opencode-plugin", "artificial-analysis", "llm", "model-picker"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/artanvrajolli/opencode-aa-scores.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./tui": "./tui.tsx"
+  }
+}
