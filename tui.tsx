@@ -81,7 +81,7 @@ function AAFooterBadge() {
   })
   return (
     <Show when={score() != null}>
-      <text fg={scoreColor(score()!)} attributes={1}> [AA {score()}]</text>
+      <text fg={scoreColor(score()!)}><i> [AA {score()}]</i></text>
     </Show>
   )
 }
